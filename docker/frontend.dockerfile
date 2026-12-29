@@ -29,7 +29,7 @@ RUN dnf -y update \
  && chmod 700 /usr/bin/python3.9
 
 # Copy only the compiled static assets — build tooling never reaches the runtime
-# image, removing every build-time npm CVE (rollup, webpack, babel, etc.).
+# image, removing every build-time npm CVE (vite, rolldown, sass, etc.).
 COPY --from=build /client/build /var/www/html/spatial-power
 
 WORKDIR /var/www/html
